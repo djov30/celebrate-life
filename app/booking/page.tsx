@@ -23,16 +23,13 @@ export default function Booking() {
     e.preventDefault()
     setStatus('sending')
 
-    // TODO: Replace with your actual form submission endpoint
-    // Example using Formspree:
-    // const response = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
-    //   method: 'POST',
-    //   headers: { 'Content-Type': 'application/json' },
-    //   body: JSON.stringify(formData)
-    // })
+    const response = await fetch('/api/booking', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData),
+    })
 
-    // Simulate form submission
-    setTimeout(() => {
+    if (response.ok) {
       setStatus('success')
       setFormData({
         name: '',
@@ -47,7 +44,9 @@ export default function Booking() {
         message: ''
       })
       setTimeout(() => setStatus('idle'), 5000)
-    }, 1500)
+    } else {
+      setStatus('error')
+    }
   }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
