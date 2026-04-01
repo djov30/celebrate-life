@@ -24,11 +24,11 @@ export default function Footer() {
             <div className="space-y-2">
               <div className="flex items-center space-x-2">
                 <Phone size={16} />
-                <span>(203) 555-0456</span>
+                <span>(516) 504-5863</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail size={16} />
-                <span>celebrate@celebratelifeevents.com</span>
+                <span>celebratelifevents@gmail.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin size={16} />

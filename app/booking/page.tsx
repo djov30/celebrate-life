@@ -81,14 +81,14 @@ export default function Booking() {
     {
       icon: <Phone className="w-6 h-6" />,
       label: "Phone",
-      value: "(203) 555-0456",
-      link: "tel:+12035550456"
+      value: "(516) 504-5863",
+      link: "tel:+15165045863"
     },
     {
       icon: <Mail className="w-6 h-6" />,
       label: "Email",
-      value: "celebrate@celebratelifeevents.com",
-      link: "mailto:celebrate@celebratelifeevents.com"
+      value: "celebratelifevents@gmail.com",
+      link: "mailto:celebratelifevents@gmail.com"
     },
     {
       icon: <MapPin className="w-6 h-6" />,
